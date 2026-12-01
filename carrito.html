@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi carrito | MAISON ÉLÉGANCE</title>
+    <meta name="description" content="Revisa tu selección y prepara tu pedido en MAISON ÉLÉGANCE.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="bg-[#F8F6F2] text-[#171717]">
+
+    <!-- NAVBAR -->
+    <header class="border-b border-[#D8C9B6] bg-[#F8F6F2]">
+        <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-6 py-6">
+
+            <a href="index.html" class="brand-name text-2xl tracking-[0.25em]">
+                MAISON ÉLÉGANCE
+            </a>
+
+            <div class="flex flex-wrap items-center gap-5 text-xs uppercase tracking-widest">
+                <a href="index.html" class="hover:opacity-60">Inicio</a>
+                <a href="catalogo.html" class="hover:opacity-60">Colección</a>
+                <a href="carrito.html" aria-current="page" class="font-semibold">Carrito</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-6 py-12 md:py-20">
+
+        <!-- PAGE TITLE -->
+        <section class="mb-12">
+            <p class="mb-4 text-xs uppercase tracking-[0.3em] text-gray-500">
+                Maison Élégance / Tu selección
+            </p>
+
+            <h1 class="font-serif text-4xl md:text-5xl">
+                Tu carrito
+            </h1>
+
+            <p class="mt-4 text-sm text-gray-500">
+                Revisa los detalles de las piezas que has seleccionado.
+            </p>
+        </section>
+
+        <!-- CART CONTENT -->
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+
+            <!-- PRODUCT -->
+            <section class="lg:col-span-2">
+
+                <div class="mb-5 flex items-center justify-between border-b border-[#D8C9B6] pb-4">
+                    <h2 class="text-sm font-semibold uppercase tracking-widest">
+                        Producto seleccionado
+                    </h2>
+
+                    <span class="text-sm text-gray-500">1 artículo</span>
+                </div>
+
+                <article class="grid grid-cols-1 gap-6 border-b border-[#D8C9B6] pb-8 sm:grid-cols-[180px_1fr]">
+
+                    <img
+                        src="https://www.suzannah.com/cdn/shop/files/ArlenaBlueNEWOct25Shootmodel2.jpg-ProductPageWebSize_1000x%402x.jpg?v=1769682804"
+                        alt="Vestido Camille azul claro de MAISON ÉLÉGANCE"
+                        class="h-64 w-full object-cover sm:h-60"
+                    >
+
+                    <div class="flex flex-col justify-between">
+
+                        <div>
+                            <p class="mb-2 text-xs uppercase tracking-widest text-gray-500">
+                                Collection 2026
+                            </p>
+
+                            <h2 class="font-serif text-2xl">
+                                Vestido Camille
+                            </h2>
+
+                            <p class="mt-2 text-sm text-gray-500">
+                                Referencia: ME-VC-001
+                            </p>
+
+                            <div class="mt-5 space-y-2 text-sm">
+                                <p><span class="font-semibold">Talla:</span> M</p>
+                                <p><span class="font-semibold">Cantidad:</span> 1</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 flex items-center justify-between">
+                            <p class="text-lg font-semibold">€89.00</p>
+
+                            <a href="producto.html"
+                               class="border-b border-black pb-1 text-xs uppercase tracking-widest hover:opacity-60">
+                                Volver al producto
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <a href="catalogo.html"
+                   class="mt-8 inline-block text-xs uppercase tracking-widest text-gray-600 hover:text-black">
+                    ← Seguir explorando la colección
+                </a>
+
+            </section>
+
+            <!-- ORDER SUMMARY -->
+            <aside class="h-fit bg-white p-7 md:p-9">
+
+                <h2 class="mb-7 font-serif text-2xl">
+                    Resumen del pedido
+                </h2>
+
+                <div class="space-y-5 text-sm">
+
+                    <div class="flex justify-between gap-4">
+                        <span class="text-gray-500">Subtotal</span>
+                        <span>€89.00</span>
+                    </div>
+
+                    <div class="flex justify-between gap-4">
+                        <span class="text-gray-500">Envío</span>
+                        <span>Por calcular</span>
+                    </div>
+
+                    <div class="border-t border-[#D8C9B6] pt-5">
+                        <div class="flex justify-between gap-4 text-base font-semibold">
+                            <span>Total</span>
+                            <span>€89.00</span>
+                        </div>
+
+                        <p class="mt-2 text-xs text-gray-500">
+                            El coste de envío se confirmará durante el proceso de compra.
+                        </p>
+                    </div>
+
+                </div>
+
+                <a href="checkout.html"
+                   class="mt-8 block w-full bg-[#171717] px-5 py-4 text-center text-xs font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-[#8A7460]">
+                    Continuar compra
+                </a>
+
+                <p class="mt-5 text-center text-xs leading-6 text-gray-500">
+                    Compra con tranquilidad. Estamos aquí para ayudarte.
+                </p>
+
+            </aside>
+
+        </div>
+
+        <!-- TRUST SECTION -->
+        <section class="mt-20 grid grid-cols-1 gap-8 border-t border-[#D8C9B6] pt-10 text-center md:grid-cols-3">
+
+            <div>
+                <h3 class="font-serif text-lg">Envíos</h3>
+                <p class="mt-2 text-sm text-gray-500">
+                    Consulta las opciones de entrega disponibles.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-serif text-lg">Atención personalizada</h3>
+                <p class="mt-2 text-sm text-gray-500">
+                    Estamos disponibles para resolver tus dudas.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-serif text-lg">Elegancia atemporal</h3>
+                <p class="mt-2 text-sm text-gray-500">
+                    Descubre piezas seleccionadas para cada ocasión.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-16 bg-[#171717] px-6 py-12 text-white">
+
+        <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 md:grid-cols-3">
+
+            <div>
+                <h2 class="font-serif text-xl tracking-widest">
+                    MAISON ÉLÉGANCE
+                </h2>
+
+                <p class="mt-4 max-w-xs text-sm leading-7 text-gray-400">
+                    Elegancia contemporánea, inspiración francesa y estilo atemporal.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="mb-4 text-xs uppercase tracking-widest">
+                    Explorar
+                </h3>
+
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="index.html" class="hover:text-white">Inicio</a></li>
+                    <li><a href="catalogo.html" class="hover:text-white">Colección</a></li>
+                    <li><a href="carrito.html" class="hover:text-white">Carrito</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="mb-4 text-xs uppercase tracking-widest">
+                    Contacto
+                </h3>
+
+                <p class="text-sm text-gray-400">
+                    contact@maisonelegance.fr
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mx-auto mt-10 max-w-7xl border-t border-gray-700 pt-6 text-center text-xs text-gray-500">
+            © 2026 MAISON ÉLÉGANCE. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+</html>
