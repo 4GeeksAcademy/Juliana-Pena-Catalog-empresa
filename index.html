@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MAISON ÉLÉGANCE | Moda francesa</title>
+
+    <meta name="description" content="Descubre MAISON ÉLÉGANCE, moda francesa contemporánea, prendas elegantes y colecciones atemporales.">
+
+    <meta name="keywords" content="moda francesa, ropa elegante, moda femenina, tienda online">
+
+    <meta name="author" content="MAISON ÉLÉGANCE">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="bg-white border-b border-stone-200">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+
+            <a href="index.html" class="brand-name text-xl md:text-2xl font-semibold">
+                MAISON ÉLÉGANCE
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Colección</a>
+                <a href="catalogo.html">Novedades</a>
+                <a href="index.html#footer">Contacto</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+
+                <form action="catalogo.html" method="get" class="hidden lg:flex">
+                    <label for="search" class="sr-only">Buscar productos</label>
+                    <input
+                        id="search"
+                        type="search"
+                        name="q"
+                        placeholder="Buscar..."
+                        class="border-b border-stone-400 px-2 py-2 text-sm outline-none"
+                    >
+                </form>
+
+                <a href="carrito.html" aria-label="Ver carrito">
+                    Carrito
+                </a>
+
+                <a href="checkout.html" aria-label="Cuenta de usuario">
+                    Cuenta
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="relative bg-stone-200 min-h-[500px] md:min-h-[650px] flex items-center">
+
+            <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1800"
+                alt="Modelo luciendo una colección de moda contemporánea"
+                class="absolute inset-0 w-full h-full object-cover"
+            >
+
+            <div class="absolute inset-0 bg-black/35"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 text-white w-full">
+
+                <p class="uppercase tracking-[0.3em] text-sm mb-6">
+                    Collection 2026
+                </p>
+
+                <h1 class="text-5xl md:text-7xl font-medium max-w-2xl mb-6">
+                    L'élégance est une attitude.
+                </h1>
+
+                <p class="text-lg mb-8 max-w-lg">
+                    Descubre una nueva forma de vestir.
+                    Prendas atemporales para cada momento.
+                </p>
+
+                <a href="catalogo.html" class="main-button">
+                    Descubrir colección
+                </a>
+
+            </div>
+        </section>
+
+        <!-- NUEVOS LANZAMIENTOS -->
+        <section class="max-w-7xl mx-auto px-6 py-20">
+
+            <div class="flex justify-between items-center mb-10">
+                <h2 class="section-title">Nuevos lanzamientos</h2>
+                <a href="catalogo.html" class="text-sm underline">
+                    Ver colección
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600"
+                             alt="Vestido elegante de colección">
+                        <h3 class="mt-4 text-lg">Vestido Camille</h3>
+                        <p class="text-stone-500 mt-1">€89.00</p>
+                    </a>
+                </article>
+
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600"
+                             alt="Chaqueta de estilo contemporáneo">
+                        <h3 class="mt-4 text-lg">Chaqueta Paris</h3>
+                        <p class="text-stone-500 mt-1">€120.00</p>
+                    </a>
+                </article>
+
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"
+                             alt="Conjunto de moda femenina">
+                        <h3 class="mt-4 text-lg">Conjunto Élise</h3>
+                        <p class="text-stone-500 mt-1">€95.00</p>
+                    </a>
+                </article>
+
+                <article class="product-card">
+    <a href="producto.html">
+        <img
+            src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=600"
+            alt="Blusa elegante de la colección Amélie"
+        >
+        <h3 class="mt-4 text-lg">Blusa Amélie</h3>
+        <p class="text-stone-500 mt-1">€65.00</p>
+    </a>
+</article>
+
+            </div>
+        </section>
+
+        <!-- MÁS VENDIDOS -->
+        <section class="bg-white py-20">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="flex justify-between items-center mb-10">
+                    <h2 class="section-title">Más vendidos</h2>
+                    <a href="catalogo.html" class="text-sm underline">
+                        Ver todos
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                    <article class="product-card">
+                        <a href="producto.html">
+                            <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"
+                                 alt="Pantalón de estilo clásico">
+                            <h3 class="mt-4 text-lg">Pantalón Louise</h3>
+                            <p class="text-stone-500 mt-1">€75.00</p>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <a href="producto.html">
+                            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?w=600"
+                                 alt="Camisa de colección">
+                            <h3 class="mt-4 text-lg">Camisa Margot</h3>
+                            <p class="text-stone-500 mt-1">€59.00</p>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <a href="producto.html">
+                            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600"
+                                 alt="Zapatos elegantes">
+                            <h3 class="mt-4 text-lg">Zapatos Colette</h3>
+                            <p class="text-stone-500 mt-1">€110.00</p>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <a href="producto.html">
+                            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+                                 alt="Bolso elegante de colección">
+                            <h3 class="mt-4 text-lg">Bolso Juliette</h3>
+                            <p class="text-stone-500 mt-1">€130.00</p>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="bg-[#171717] text-white py-14">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+                <div>
+                    <h2 class="brand-name text-xl mb-4">
+                        MAISON ÉLÉGANCE
+                    </h2>
+                    <p class="text-stone-400 text-sm leading-7">
+                        Elegancia francesa, diseño contemporáneo
+                        y prendas pensadas para perdurar.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Categorías</h3>
+                    <ul class="text-stone-400 text-sm space-y-3">
+                        <li><a href="catalogo.html">Calzado</a></li>
+                        <li><a href="catalogo.html">Camisas</a></li>
+                        <li><a href="catalogo.html">Pantalones</a></li>
+                        <li><a href="catalogo.html">Accesorios</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Información legal</h3>
+                    <ul class="text-stone-400 text-sm space-y-3">
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="#">Sobre la marca</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Contacto</h3>
+                    <p class="text-stone-400 text-sm leading-7">
+                        Paris, France<br>
+                        contact@maisonelegance.fr
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-stone-700 mt-12 pt-6 text-center text-stone-500 text-xs">
+                © 2026 MAISON ÉLÉGANCE. Todos los derechos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
