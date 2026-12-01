@@ -1,0 +1,81 @@
+
+/* =================================
+   MAISON ÉLÉGANCE - GLOBAL STYLES
+================================= */
+
+:root {
+    --color-black: #171717;
+    --color-ivory: #F8F6F2;
+    --color-beige: #D8C9B6;
+    --color-brown: #8A7460;
+    --color-white: #FFFFFF;
+    --font-main: 'Montserrat', sans-serif;
+    --font-elegant: 'Playfair Display', serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-ivory);
+    color: var(--color-black);
+    font-family: var(--font-main);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-elegant);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.brand-name {
+    font-family: var(--font-elegant);
+    letter-spacing: 0.12em;
+}
+
+.section-title {
+    font-family: var(--font-elegant);
+    font-size: 2rem;
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.03);
+}
+
+.main-button {
+    display: inline-block;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 14px 28px;
+    transition: background-color 0.3s ease;
+}
+
+.main-button:hover {
+    background-color: var(--color-brown);
+}
