@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Collection | MAISON ÉLÉGANCE</title>
+
+    <meta name="description" content="Explora la colección de MAISON ÉLÉGANCE. Descubre prendas, calzado y accesorios de inspiración francesa.">
+    <meta name="author" content="MAISON ÉLÉGANCE">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="bg-white border-b border-stone-200">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+
+            <a href="index.html" class="brand-name text-xl md:text-2xl font-semibold">
+                MAISON ÉLÉGANCE
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Colección</a>
+                <a href="catalogo.html">Novedades</a>
+                <a href="index.html#footer">Contacto</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+
+                <form action="catalogo.html" method="get" class="hidden lg:flex">
+                    <label for="search" class="sr-only">Buscar productos</label>
+                    <input
+                        id="search"
+                        type="search"
+                        name="q"
+                        placeholder="Buscar..."
+                        class="border-b border-stone-400 px-2 py-2 text-sm outline-none"
+                    >
+                </form>
+
+                <a href="carrito.html" aria-label="Ver carrito">Carrito</a>
+                <a href="checkout.html" aria-label="Cuenta de usuario">Cuenta</a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ENCABEZADO DEL CATÁLOGO -->
+        <section class="max-w-7xl mx-auto px-6 pt-16 pb-10">
+
+            <p class="uppercase tracking-[0.3em] text-xs text-stone-500 mb-4">
+                MAISON ÉLÉGANCE / COLLECTION 2026
+            </p>
+
+            <h1 class="text-4xl md:text-6xl mb-5">
+                La Collection
+            </h1>
+
+            <p class="text-stone-500 max-w-2xl leading-7">
+                Descubre nuestra selección de prendas atemporales,
+                donde la elegancia francesa se encuentra con
+                el estilo contemporáneo.
+            </p>
+
+        </section>
+
+        <!-- FILTROS -->
+        <section class="max-w-7xl mx-auto px-6 pb-10">
+
+            <div class="border-y border-stone-300 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+
+                <div>
+                    <p class="text-xs uppercase tracking-widest text-stone-500 mb-3">
+                        Categoría
+                    </p>
+
+                    <div class="flex flex-wrap gap-3">
+
+                        <a href="catalogo.html" class="bg-black text-white px-4 py-2 text-sm">
+                            Todos
+                        </a>
+
+                        <a href="#productos" class="border border-stone-300 px-4 py-2 text-sm hover:bg-black hover:text-white">
+                            Calzado
+                        </a>
+
+                        <a href="#productos" class="border border-stone-300 px-4 py-2 text-sm hover:bg-black hover:text-white">
+                            Camisas
+                        </a>
+
+                        <a href="#productos" class="border border-stone-300 px-4 py-2 text-sm hover:bg-black hover:text-white">
+                            Pantalones
+                        </a>
+
+                        <a href="#productos" class="border border-stone-300 px-4 py-2 text-sm hover:bg-black hover:text-white">
+                            Accesorios
+                        </a>
+
+                    </div>
+                </div>
+
+                <div>
+                    <label for="size" class="block text-xs uppercase tracking-widest text-stone-500 mb-3">
+                        Filtrar por talla
+                    </label>
+
+                    <select
+                        id="size"
+                        name="size"
+                        class="border border-stone-300 bg-white px-5 py-3 text-sm w-full md:w-48"
+                    >
+                        <option value="">Todas las tallas</option>
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GRID DE PRODUCTOS -->
+        <section id="productos" class="max-w-7xl mx-auto px-6 pb-20">
+
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="font-semibold text-sm">
+                    Nuestra selección
+                </h2>
+
+                <p class="text-sm text-stone-500">
+                    20 productos
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 gap-y-12">
+
+                <!-- PRODUCTO 1 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://www.suzannah.com/cdn/shop/files/ArlenaBlueNEWOct25Shootmodel2.jpg-ProductPageWebSize_1000x%402x.jpg?v=1769682804" alt="Vestido Camille">
+                        <h3 class="mt-4 text-lg">Vestido Camille</h3>
+                        <p class="text-stone-500 mt-1">€89.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 2 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img  src="https://images.unsplash.com/photo-1747814896398-bdf36d11f596?auto=format&fit=crop&w=600&q=80" alt="Chaqueta Paris">
+                        <h3 class="mt-4 text-lg">Chaqueta Paris</h3>
+                        <p class="text-stone-500 mt-1">€120.00</p>
+                    </a>
+                </article>
+               
+<!-- PRODUCTO 3 -->
+<article class="product-card">
+    <a href="producto.html">
+        <img
+            src="https://thecommense.com/cdn/shop/files/B1733211367499_1800x1800.jpg?v=1737020724"
+            alt="Conjunto Élise de blazer y falda burdeos"
+        >
+        <h3 class="mt-4 text-lg">Conjunto Élise</h3>
+        <p class="text-stone-500 mt-1">€95.00</p>
+    </a>
+</article>
+                <!-- PRODUCTO 4 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://cdn11.bigcommerce.com/s-vspt61dziw/images/stencil/2560w/products/1755/16218/TheFold_Maia_Lace_Blouse_Ivory_DB472_2504_1_v2__52804.1744640647.jpg?c=1" alt="Blusa Amélie">
+                        <h3 class="mt-4 text-lg">Blusa Amélie</h3>
+                        <p class="text-stone-500 mt-1">€65.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 5 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://www.hollandcooper.com/cdn/shop/files/11_-_High_Waisted_Straight_Trouser_oatmeal__243_3_2048x2048.jpg?v=1743091842" alt="Pantalón Louise">
+                        <h3 class="mt-4 text-lg">Pantalón Louise</h3>
+                        <p class="text-stone-500 mt-1">€75.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 6 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://old-money-style.fr/cdn/shop/files/old-money-blouse-1_a1e0e081-580a-49ee-ab6d-333b337d5435.jpg?v=1763723310&width=1024" alt="Camisa Margot">
+                        <h3 class="mt-4 text-lg">Camisa Margot</h3>
+                        <p class="text-stone-500 mt-1">€59.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 7 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img  src="https://azwiljtrbtaupofwmpzb.supabase.co/storage/v1/render/image/public/product-uploads/fe45fd27-2b2d-48ac-b1fe-f6ab8fffcbfc/scene-previews/1776755942377-gtu4o0.jpg?height=800&quality=75&resize=cover&width=640" alt="Zapatos Colette">
+                        <h3 class="mt-4 text-lg">Zapatos Colette</h3>
+                        <p class="text-stone-500 mt-1">€110.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 8 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://www.teddyblake.com/cdn/shop/files/Beige_PP_1400x.jpg?v=1759421599" alt="Bolso Juliette">
+                        <h3 class="mt-4 text-lg">Bolso Juliette</h3>
+                        <p class="text-stone-500 mt-1">€130.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 9 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://i.etsystatic.com/63438075/r/il/3d900b/8106186349/il_800x800.8106186349_6j8x.jpg" alt="Vestido Charlotte">
+                        <h3 class="mt-4 text-lg">Vestido Charlotte</h3>
+                        <p class="text-stone-500 mt-1">€99.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 10 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://mediahub.karenmillen.com/bkk24723_camel_xl" alt="Abrigo Madeleine">
+                        <h3 class="mt-4 text-lg">Abrigo Madeleine</h3>
+                        <p class="text-stone-500 mt-1">€145.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 11 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.pexels.com/photos/13895355/pexels-photo-13895355.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blusa Sophie">
+                        <h3 class="mt-4 text-lg">Blusa Sophie</h3>
+                        <p class="text-stone-500 mt-1">€69.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 12 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.unsplash.com/photo-1511280303142-0051e93baeeb?auto=format&fit=crop&w=600&q=80" alt="Chaqueta Gabrielle">
+                        <h3 class="mt-4 text-lg">Chaqueta Gabrielle</h3>
+                        <p class="text-stone-500 mt-1">€135.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 13 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://i.mdel.net/i/db/2025/10/2623894/2623894-800w.jpg" alt="Camisa Antoine">
+                        <h3 class="mt-4 text-lg">Camisa Antoine</h3>
+                        <p class="text-stone-500 mt-1">€72.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 14 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://cdn.shopify.com/s/files/1/0322/6841/9208/files/HERO_99cdc06e-31af-4cdc-8a53-415ee0d285d0.jpg?v=1756102228" alt="Calzado sportif">
+                        <h3 class="mt-4 text-lg">Sneakers Émile</h3>
+                        <p class="text-stone-500 mt-1">€105.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 15 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://www.isabelbernard.com/cdn/shop/files/IB25038-078_5055_2048x2048.jpg?v=1756300479" alt="Bolso Madeleine">
+                        <h3 class="mt-4 text-lg">Bolso Madeleine</h3>
+                        <p class="text-stone-500 mt-1">€125.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 16 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="Pantalón Étienne de mezclilla azul oscuro lucido por una modelo">
+                        <h3 class="mt-4 text-lg">Pantalón Étienne</h3>
+                        <p class="text-stone-500 mt-1">€82.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 17 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://www.rolandmouret.com/cdn/shop/files/RM-PF26-027M-WS-BU-1.jpg?v=1780931650" alt="Vestido Juliette">
+                        <h3 class="mt-4 text-lg">Vestido Juliette</h3>
+                        <p class="text-stone-500 mt-1">€115.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 18 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://http2.mlstatic.com/D_NQ_NP_889284-MLB110715415893_042026-O-lenco-de-seda-pura-xale-echarpe-moda-festa-feminino-1x1metro.webp" alt="Accesorio de moda">
+                        <h3 class="mt-4 text-lg">Accesorio Claire</h3>
+                        <p class="text-stone-500 mt-1">€45.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 19 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://olarsgrace.com/cdn/shop/files/IMG_3630.jpg?v=1731539120" alt="Conjunto Manon">
+                        <h3 class="mt-4 text-lg">Conjunto Manon</h3>
+                        <p class="text-stone-500 mt-1">€140.00</p>
+                    </a>
+                </article>
+
+                <!-- PRODUCTO 20 -->
+                <article class="product-card">
+                    <a href="producto.html">
+                        <img src="https://static.wixstatic.com/media/ba2962_8dcec47ecda44765a8d69bcd2f056788~mv2.png/v1/fill/w_980,h_1470,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/ba2962_8dcec47ecda44765a8d69bcd2f056788~mv2.png" alt="Colección de moda francesa">
+                        <h3 class="mt-4 text-lg">Blusa Victoire</h3>
+                        <p class="text-stone-500 mt-1">€78.00</p>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="bg-[#171717] text-white py-14">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+
+                <div>
+                    <h2 class="brand-name text-xl mb-4">
+                        MAISON ÉLÉGANCE
+                    </h2>
+
+                    <p class="text-stone-400 text-sm leading-7">
+                        Elegancia francesa, diseño contemporáneo
+                        y prendas pensadas para perdurar.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Categorías</h3>
+
+                    <ul class="text-stone-400 text-sm space-y-3">
+                        <li><a href="#productos">Calzado</a></li>
+                        <li><a href="#productos">Camisas</a></li>
+                        <li><a href="#productos">Pantalones</a></li>
+                        <li><a href="#productos">Accesorios</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Información legal</h3>
+
+                    <ul class="text-stone-400 text-sm space-y-3">
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="#">Sobre la marca</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Contacto</h3>
+
+                    <p class="text-stone-400 text-sm leading-7">
+                        Paris, France<br>
+                        contact@maisonelegance.fr
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-stone-700 mt-12 pt-6 text-center text-stone-500 text-xs">
+                © 2026 MAISON ÉLÉGANCE. Todos los derechos reservados.
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
