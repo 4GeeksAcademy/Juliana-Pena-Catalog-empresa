@@ -1,44 +1,103 @@
-# HTML Hello
+# MAISON ÉLÉGANCE
+**Una experiencia de moda francesa, elegante y contemporánea.**
 
-El boilerplate más básico para cualquier estudiante de 4Geeks Academy, empieza tu primer sitio web desde cero.
+MAISON ÉLÉGANCE es un prototipo de tienda online de moda femenina inspirado en la estética francesa. El proyecto ofrece una experiencia de navegación sencilla, elegante y adaptable a dispositivos móviles.
 
-> Tienes un video tutorial sobre [cómo usar esta plantilla para crear tu primer sitio web aquí](https://youtu.be/dfbDCMu_p-0).
+## Características
 
-## ¿Qué hacer a continuación?
+- Página de inicio con presentación de la marca.
+- Catálogo de productos con 20 artículos.
+- Página de detalle de producto.
+- Carrito de compras con resumen de precios.
+- Página de checkout con formulario de información y opciones visuales de pago.
+- Diseño responsive para móviles, tablets y escritorio.
+- Navegación compartida entre las páginas.
+- Metadatos SEO y favicon de marca.
+- Datos estructurados Schema.org en la página de producto.
 
-Crea un archivo `index.html` con [la estructura básica de HTML](https://4geeks.com/es/lesson/what-is-html-learn-html-es#estructura-de-pgina) y ve el resultado en vivo corriendo un servidor web utilizando el siguiente comando:
+> **Nota:** Este proyecto es un prototipo académico. El carrito, los filtros, el procesamiento de pedidos y los pagos no cuentan con funcionalidad dinámica ni procesamiento real.
 
-```bash
-$ pip3 install flask && python3 server.py
+## Tecnologías utilizadas
+
+- HTML5 semántico.
+- Tailwind CSS.
+- CSS personalizado.
+- Python y Flask para el servidor local.
+- Git y GitHub para el control de versiones y colaboración.
+
+## Estructura del proyecto
+
+```
+Juliana-Pena-Catalog-empresa/
+├── assets/
+│   ├── css/
+│   │   ├── styles.css
+│   │   ├── tailwind-input.css
+│   │   └── tailwind.css
+│   └── img/
+│       └── favicon.svg
+├── index.html
+├── catalogo.html
+├── producto.html
+├── carrito.html
+├── checkout.html
+├── server.py
+├── package.json
+└── tailwind.config.js
 ```
 
-- Puedes crear tantos archivos HTML cómo desees.
-- También puedes crear archivos CSS e importarlos en tu página web utilizando una etiqueta `<link>` ubicándola entre las etiquetas `<head></head>`, de la siguiente manera:
+## Cómo ejecutar el proyecto localmente
 
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
+### 1. Clonar el repositorio
+
+```
+git clone https://github.com/4GeeksAcademy/Juliana-Pena-Catalog-empresa.git
+cd Juliana-Pena-Catalog-empresa
 ```
 
-- Si deseas usar Tailwind CSS, agrégalo de forma opcional mediante el CDN oficial de Tailwind CSS v4 dentro del mismo `<head>`:
+### 2. Instalar las dependencias
 
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
+```
+npm install
+pip3 install flask
 ```
 
+### 3. Compilar Tailwind CSS
 
-## Agradecimientos
+```
+npx tailwindcss -i ./assets/css/tailwind-input.css -o ./assets/css/tailwind.css --minify
+```
 
-Esta y otras plantillas son utilizadas para [aprender a programar](https://4geeksacademy.com/es/aprender-a-programar/aprender-a-programar-desde-cero) por parte de los alumnos de 4Geeks Academy [Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp). 
+### 4. Iniciar el servidor
 
-Realizado por [Alejandro Sánchez](https://twitter.com/alesanchezr) y muchos otros contribuyentes. 
+```
+python3 server.py
+```
+Abre el puerto 3000 desde la sección **Ports** de GitHub Codespaces para visualizar el sitio.
 
-Conoce más sobre nuestros [Cursos de Programación](https://4geeksacademy.com/es/curso-de-programacion-desde-cero/?lang=es) para convertirte en [Full Stack Developer](https://4geeksacademy.com/es/desarrollador-full-stack/desarrollador-full-stack), o nuestro [Data Science Bootcamp](https://4geeksacademy.com/es/coding-bootcamps/curso-datascience-machine-learning).
+## Páginas del sitio
+
+Página | Archivo
+
+Inicio | `index.html`
+
+Catálogo | `catalogo.html`
+
+Producto | `producto.html`
+
+Carrito | `carrito.html`
+
+Checkout | `checkout.html`
+
+## Identidad visual
+
+- **Negro:** `#171717`
+- **Marfil:** `#F8F6F2`
+- **Beige:** `#D8C9B6`
+- **Marrón:** `#8A7460`
+- **Tipografías:** Montserrat y Playfair Display.
+
+## Autora
+Proyecto desarrollado como parte del programa **AI Engineering / Web Development de 4Geeks Academy**.
+
+Repositorio: [Juliana-Pena-Catalog-empresa](https://github.com/4GeeksAcademy/Juliana-Pena-Catalog-empresa)
