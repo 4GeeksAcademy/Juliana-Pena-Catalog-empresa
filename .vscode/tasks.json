@@ -9,7 +9,28 @@
 				"server.py"
 			],
 			"isBackground": true,
-			"problemMatcher": [],
+			"problemMatcher": {
+				"owner": "custom",
+				"pattern": {
+					"regexp": "^$",
+					"message": 1
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": ".*",
+					"endsPattern": ".*Running on http://127\\.0\\.0\\.1:3000.*"
+				}
+			},
+			"serverReadyAction": {
+				"pattern": "http://127\\.0\\.0\\.1:(\\d+)",
+				"uriFormat": "http://localhost:%s",
+				"action": "openExternally"
+			},
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated",
+				"focus": false
+			},
 			"group": "build"
 		}
 	]
