@@ -6,7 +6,8 @@ except ImportError:
     print("You don't have Flask installed, run `$ pip3 install flask` and try again")
     exit(1)
 
-import os, subprocess
+import os
+import subprocess
 
 static_file_dir = os.path.join(os.path.dirname(os.path.realpath(__file__)), './')
 app = Flask(__name__)
@@ -34,4 +35,5 @@ def serve_any_other_file(path):
     response.cache_control.max_age = 0 # avoid cache memory
     return response
 
-app.run(host='0.0.0.0',port=3000, debug=True, extra_files=['./',])
+port = int(os.environ.get("PORT", "3000"))
+app.run(host='0.0.0.0', port=port, debug=False)
